@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Juan | Portfólio</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Fundo -->
+  <canvas id="background"></canvas>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <a class="brand" href="#" data-nav="home">victor/juan</a>
+
+    <div class="topbar-right">
+      <button class="lang">PT</button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <!-- Menu overlay -->
+  <aside class="menu" id="menu" aria-hidden="true">
+    <div class="menu-panel">
+      <div class="menu-head">
+        <span class="menu-title">Menu</span>
+        <button class="menu-close" id="menuClose">Fechar</button>
+      </div>
+
+      <nav class="menu-links">
+        <button data-nav="home">Home</button>
+        <button data-nav="work">Work</button>
+        <button data-nav="about">About</button>
+        <button data-nav="contact">Contact</button>
+      </nav>
+
+      <div class="menu-social">
+        <a href="https://github.com/" target="_blank" rel="noreferrer">↗ GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noreferrer">↗ LinkedIn</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- App screens -->
+  <main class="app" id="app">
+    <!-- HOME -->
+    <section class="screen is-active" id="home" data-screen="home">
+      <div class="screen-inner">
+        <p class="kicker">Hey, eu sou</p>
+        <h1 class="big">Victor Juan</h1>
+        <p class="kicker">Mas você pode me chamar de</p>
+        <h2 class="big alt">Victor</h2>
+
+        <p class="desc">
+          Desenvolvedor <strong>Full Stack</strong>, com foco em Web & Mobile e automações
+          para ganhar tempo e reduzir erro no dia a dia.
+        </p>
+
+        <div class="cta">
+          <button class="linkbtn" data-nav="work">→ Ver meus projetos</button>
+          <button class="linkbtn ghost" data-nav="about">→ Mais sobre mim</button>
+        </div>
+
+        <p class="footnote">Designed & coded by Victor © 2026</p>
+      </div>
+    </section>
+
+    <!-- WORK -->
+<section class="screen" id="work" data-screen="work">
+  <div class="screen-inner work-shell">
+    <div class="work-left">
+      <h2 class="title">Work</h2>
+      <div class="work-list2" id="workList2"></div>
+    </div>
+
+    <div class="work-right">
+      <div class="preview-box" id="previewBox">
+        <div class="preview-label">PREVIEW</div>
+      </div>
+
+      <div class="desc-box">
+        <h3 id="projTitle">Selecione um projeto</h3>
+        <p id="projDesc" class="proj-desc">
+          Clique em um item na lista para ver detalhes aqui.
+        </p>
+
+        <div class="proj-meta" id="projMeta"></div>
+
+        <div class="proj-actions" id="projActions"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ABOUT -->
+    <section class="screen" id="about" data-screen="about">
+      <div class="screen-inner">
+        <h2 class="title">About</h2>
+
+        <div class="about-grid">
+          <div class="about-block">
+            <h3>Resumo</h3>
+            <p>
+              Sou estudante universitário com foco em desenvolvimento de sistemas,
+              aplicações web/mobile e automação. Gosto de projetos práticos e bem organizados.
+            </p>
+          </div>
+
+          <div class="about-block">
+            <h3>Skills</h3>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+              <span>Node.js</span><span>Express</span><span>MongoDB</span><span>SQL</span>
+              <span>Kotlin</span><span>Room</span><span>Power Automate</span><span>Excel</span>
+            </div>
+          </div>
+
+          <div class="about-block wide">
+            <h3>O que eu busco</h3>
+            <p>
+              Evoluir como Full Stack, entregar projetos com UI limpa, performance boa e integrações reais.
+              Também curto automações e dashboards pra suporte ao negócio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="screen" id="contact" data-screen="contact">
+      <div class="screen-inner">
+        <h2 class="title">Contact</h2>
+
+        <div class="contact">
+          <a class="contact-link" href="mailto:seuemail@email.com">→ seuemail@email.com</a>
+          <a class="contact-link" href="https://github.com/" target="_blank" rel="noreferrer">→ GitHub</a>
+          <a class="contact-link" href="https://linkedin.com/" target="_blank" rel="noreferrer">→ LinkedIn</a>
+        </div>
+
+        <p class="footnote">Se quiser, eu adapto pra puxar projetos do GitHub automaticamente.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/background.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
